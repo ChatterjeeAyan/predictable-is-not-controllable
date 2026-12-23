@@ -1,0 +1,115 @@
+# --- existing keys (kept) ---
+maes2026lewm 2603.19312
+terver2025jepawm 2512.24497
+liu2026ajepa 2609.31161
+vakalis2026gap 2608.29998
+li2026dygwm 2610.19364
+schutz2026gdm 2609.28670
+li2026beliefgraph 2610.05409
+yang2026worldasgraph 2609.38927
+miao2026vclmu 2610.04475
+nam2026cjepa 2602.11389
+assran2025vjepa2 2506.09985
+skenderi2023graphjepa 2309.16014 Transactions_on_Machine_Learning_Research_(TMLR)_(per_arXiv_comment)
+sanchez2020gns 2002.09405 ICML_2020_(per_arXiv_comment)
+klindt2026when 2605.26379 NeurIPS_2026_(per_arXiv_comment)
+
+balestriero2025lejepa 2511.08544
+zhou2024dinowm 2411.04983
+# --- new: JEPA foundations / theory ---
+bardes2024vjepa 2404.08471
+littwin2024jepa 2407.03475
+sobal2022jepa 2211.10831 NeurIPS_2022_Workshop_on_Self-Supervised_Learning:_Theory_and_Practice_(per_arXiv_comment)
+balestriero2024learning 2402.11337
+bardes2022vicreg 2105.04906 ICLR_2022_(per_arXiv_comment)
+grill2020byol 2006.07733
+balestriero2025gaussian 2510.05949
+yu2025auxiliary 2509.12249
+demelocosta2026drive 2610.02344 NeurIPS_2026_(per_arXiv_comment)
+das2026lejepa 2611.31216
+chen2026impossibility 2612.26987
+gulati2026contrast 2606.07770 NeurIPS_2026_(per_arXiv_comment)
+potapov2026reconstruction 2603.14131
+zheng2026dsreg 2610.09457
+tang2022understanding 2212.03319
+ni2024bridging 2401.08898 ICLR_2024_(per_arXiv_comment)
+garrido2024iwm 2403.00504
+demirel2026lambdajepa 2609.35288
+wu2026visreg 2606.02572
+zimmermann2025kerjepa 2512.19605
+zhao2026subjepa 2605.09241
+# --- latent / JEPA world models, planning ---
+sobal2025pldm 2502.14819
+cui2026generalization 2606.27014
+resani2026dojepa 2609.37378
+balestriero2026counterfactual 2611.24778
+li2026invariance 2612.07779
+toso2026jepabisim 2602.18639
+byrd2026cfjepa 2610.00727
+li2026dueling 2608.06706
+ivashkov2026sensorimotor 2606.20104 NeurIPS_2026_(per_arXiv_comment)
+lei2026misjudge 2612.32755 ICLR_2027_(per_arXiv_comment)
+zhang2026select 2609.05461
+li2026rcaux 2605.07278 NeurIPS_2026_(per_arXiv_comment)
+baur2026doubt 2611.34830
+zhang2026hwm 2604.03208 CoRL_2026_(per_arXiv_comment)
+wang2026straightening 2603.12231 ICML_2026_(per_arXiv_comment)
+maes2026stableworldmodel 2602.08968
+yin2026planner 2611.41001
+oved2026shorthops 2612.11606
+toso2026unstable 2610.07540
+ulmen2025statespace 2508.10489 IFAC_Joint_Symposia_on_Mechatronics_&_Robotics_2025_(per_arXiv_comment)
+hauri2026dreamercdp 2603.07083
+burchi2024mudreamer 2405.15083
+ma2026dewm 2612.28582
+yalovetzky2026lehami 2610.15267
+lv2026leshell 2612.27309
+zoabi2026hjepa 2609.33497
+hansen2022tdmpc 2203.04955
+hansen2024tdmpc2 2310.16828 ICLR_2024_(per_arXiv_comment)
+hafner2019planet 1811.04551
+hafner2020dreamer 1912.01603
+hafner2023dreamerv3 2301.04104
+schwarzer2021spr 2007.05929
+# --- graph JEPA / graph SSL ---
+zhang2026nodejepa 2608.04381
+xu2026hpjepa 2608.00491
+iyer2026mjepa 2610.25163
+rabby2026graphjepa 2608.20516
+wang2026gbjepa 2608.05928
+zhang2026sgjepa 2607.18412
+kulczykowski2026lejepa 2609.04261
+elsheikh2026celljepa 2602.02093
+thakoor2022bgrl 2102.06514 ICLR_2022_(per_arXiv_comment)
+hou2022graphmae 2205.10803 KDD_2022_(per_arXiv_comment)
+# --- graph world models / simulators ---
+battaglia2016interaction 1612.00222 NeurIPS_2016_(per_arXiv_comment)
+sanchezgonzalez2018graph 1806.01242 ICML_2018_(per_arXiv_comment)
+kipf2020cswm 1911.12247 ICLR_2020_(per_arXiv_comment)
+pfaff2021meshgraphnets 2010.03409
+zang2020ndcn 1908.06491
+poli2019gde 1911.07532
+feng2025gwm 2507.10539
+liu2026gwmsurvey 2604.27895
+su2026epimind 2609.35545
+song2026rollout 2606.27780
+ding2026worldgraph 2609.34159
+# --- causal representation learning ---
+
+ahuja2023interventional 2209.11924
+lippe2022citris 2202.03169 ICML_2022_(per_arXiv_comment)
+brehmer2022weakly 2203.16437 NeurIPS_2022_(per_arXiv_comment)
+# --- perturbation prediction (arXiv) ---
+qiu2026chreode 2605.28111
+gao2026deltagap 2611.10658
+bendidi2026occam 2611.21959
+wei2025vcworld 2512.00306 ICLR_2026_(per_arXiv_comment)
+# --- distractors / task-irrelevant information in MBRL ---
+zhang2021dbc 2006.10742 ICLR_2021_(per_arXiv_comment)
+fu2021tia 2106.15612
+wang2022denoised 2206.15477
+pan2022isodream 2205.13817
+okada2021dreaming 2007.14535 ICRA_2021_(per_arXiv_comment)
+deng2022dreamerpro 2110.14565
+zhu2023repo 2309.00082
+hutson2024policy 2412.05766 NeurIPS_2024_(per_arXiv_comment)

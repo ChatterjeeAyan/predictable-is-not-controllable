@@ -1,0 +1,12 @@
+roohani2024gears	10.1038/s41587-023-01905-6	art
+piccoli2026polymer	10.1039/d5dd00308c	art
+norman2019exploring	10.1126/science.aax4438	art
+ahlmann2025deep	10.1038/s41592-025-02772-6	art
+lotfollahi2023cpa	10.15252/msb.202211517	art
+cui2024scgpt	10.1038/s41592-024-02201-0	art
+vinastorne2025systema	10.1038/s41587-025-02777-8	art
+csendes2025benchmarking	10.1186/s12864-025-11600-2	art
+replogle2022mapping	10.1016/j.cell.2022.05.013	art
+rubinstein1999cem	10.1023/a:1010091220143	art
+assran2023ijepa	10.1109/cvpr52729.2023.01499	art
+scholkopf2021causal	10.1109/jproc.2021.3058954	art

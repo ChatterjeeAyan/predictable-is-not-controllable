@@ -1,0 +1,13 @@
+ti:"Learning by Reconstruction Produces Uninformative Features For Perception"
+abs:reconstruction AND abs:"uninformative features"
+ti:"Understanding self-predictive learning for reinforcement learning"
+ti:"Bridging State and History Representations: Understanding Self-Predictive RL"
+ti:"Learning and Leveraging World Models in Visual Representation Learning"
+abs:"joint embedding" AND abs:reconstruction AND abs:"noise" AND abs:theory AND abs:linear
+abs:"self-predictive" AND abs:"distractors"
+abs:JEPA AND abs:MAE AND abs:"noisy"
+ti:"Data-Efficient Reinforcement Learning with Self-Predictive Representations"
+ti:"Dream to Control"
+ti:"Learning Latent Dynamics for Planning from Pixels"
+abs:JEPA AND abs:distractor*
+abs:"latent world model" AND abs:"nuisance"

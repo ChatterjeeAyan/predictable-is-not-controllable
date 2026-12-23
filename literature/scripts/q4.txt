@@ -1,0 +1,15 @@
+# (d) graph world models / simulators / network dynamics
+abs:"graph world model"
+ti:"graph world model" OR ti:"graph world models"
+abs:"world model" AND abs:"graph neural network" AND abs:action*
+ti:"Graph Networks as Learnable Physics Engines for Inference and Control"
+ti:"Interaction Networks for Learning about Objects, Relations and Physics"
+ti:"Contrastive Learning of Structured World Models"
+ti:"Learning Mesh-Based Simulation with Graph Networks"
+ti:"Neural Dynamics on Complex Networks"
+abs:"network dynamics" AND abs:"graph neural" AND abs:learn* AND abs:control
+abs:"control of network dynamics" AND abs:neural
+ti:"Graph Neural Ordinary Differential Equations"
+abs:"dynamics on networks" AND abs:"neural ODE"
+abs:"graph" AND abs:"world model" AND abs:JEPA AND abs:node*
+abs:"gene regulatory network" AND abs:"world model"

@@ -1,0 +1,133 @@
+{"q": "all:\"joint-embedding predictive architecture\"", "total": 423, "ids": ["2410.19560v1", "2507.02915v2", "2511.17354v4", "2607.00277v1", "2410.03755v2", "2311.15830v3", "2301.08243v3", "2608.06062v1", "2405.17995v1", "2406.12913v1", "2603.29796v1", "2403.18843v1", "2408.02514v1", "2412.10925v1", "2607.16350v1", "2307.12698v1", "2607.09205v1", "2407.10733v1", "2511.18424v1", "2607.11772v1", "2606.25225v1", "2610.19411v1", "2605.31068v1", "2501.14622v5", "2610.05731v1", "2409.05929v6", "2603.00049v1", "2410.13867v1", "2609.31680v1", "2611.25194v2", "2309.16014v3", "2607.09798v1", "2609.34085v1", "2603.20111v2", "2509.15470v1", "2504.03169v2", "2603.19312v3", "2610.08400v1", "2311.15153v6", "2602.17162v4"]}
+{"q": "abs:JEPA AND abs:collapse", "total": 104, "ids": ["2510.05949v1", "2410.19560v1", "2609.35288v2", "2610.00727v1", "2601.00366v1", "2607.23531v1", "2504.16591v1", "2605.09241v1", "2606.31232v1", "2608.29029v3", "2608.07409v1", "2611.09302v1", "2603.20111v2", "2606.19398v2", "2602.04643v2", "2605.25313v1", "2610.02344v1", "2509.12249v2", "2409.05929v6", "2608.05720v2", "2606.00706v2", "2602.09040v1", "2609.23881v1", "2611.16639v3", "2608.21160v1", "2610.29528v1", "2611.40543v1", "2608.22642v4", "2609.33497v1", "2601.14354v1", "2610.03587v2", "2501.04969v2", "2602.01456v2", "2609.25541v1", "2607.20202v1", "2609.33110v1", "2606.01443v1", "2607.16350v1", "2605.07554v2", "2510.00739v1"]}
+{"q": "abs:JEPA AND abs:reconstruction AND abs:noisy", "total": 11, "ids": ["2608.29029v3", "2601.14354v1", "2610.29528v1", "2608.00114v1", "2507.18424v1", "2602.19322v2", "2610.12407v2", "2610.03587v2", "2610.37391v1", "2611.31910v1", "2610.11704v1"]}
+{"q": "ti:\"How JEPA Avoids Noisy Features\"", "total": 1, "ids": ["2407.03475v1"]}
+{"q": "abs:JEPA AND abs:\"implicit bias\"", "total": 1, "ids": ["2407.03475v1"]}
+{"q": "ti:LeJEPA", "total": 12, "ids": ["2611.31216v1", "2605.26379v2", "2608.30594v1", "2609.04261v1", "2607.02404v2", "2602.07016v1", "2511.08544v3", "2603.16281v2", "2607.15295v1", "2610.24681v2", "2608.04213v1", "2612.26987v1"]}
+{"q": "abs:SIGReg", "total": 58, "ids": ["2603.05924v1", "2611.31216v1", "2607.21622v2", "2607.13612v1", "2612.19797v1", "2608.28625v1", "2607.17019v2", "2608.17542v1", "2611.06901v1", "2607.26924v3", "2511.08544v3", "2608.11174v2", "2607.15295v1", "2612.14476v1", "2608.29426v2", "2605.20107v2", "2606.01443v1", "2512.19605v2", "2610.10299v1", "2609.37798v1", "2610.06226v2", "2611.41536v2", "2610.20158v1", "2612.26987v1", "2602.00653v2", "2610.28855v1", "2611.41588v1", "2610.24681v2", "2610.15450v1", "2601.17933v1", "2609.30214v1", "2605.31068v1", "2612.27309v1", "2607.14537v1", "2607.17574v1", "2611.10632v1", "2612.18500v1", "2606.02572v1", "2612.24874v1", "2608.25244v1"]}
+{"q": "ti:VICReg", "total": 8, "ids": ["2610.06096v1", "2610.32630v1", "2509.07289v2", "2105.04906v3", "2506.18104v1", "2312.11240v1", "2409.11632v2", "2204.02697v5"]}
+{"q": "ti:\"Bootstrap your own latent\"", "total": 2, "ids": ["2006.07733v3", "2204.04545v1"]}
+{"q": "ti:V-JEPA", "total": 19, "ids": ["2610.14324v2", "2610.34033v2", "2611.15143v1", "2610.23968v2", "2603.14482v3", "2609.37250v2", "2612.18975v1", "2506.09985v1", "2612.23371v1", "2609.18562v1", "2611.41299v1", "2611.17831v1", "2610.30160v1", "2606.26410v3", "2607.11998v1", "2610.26780v1", "2609.16778v2", "2612.23060v1", "2407.10311v1"]}
+{"q": "abs:JEPA AND abs:theory AND abs:identifiab*", "total": 0, "ids": []}
+{"q": "ti:\"V-JEPA\" AND ti:features AND ti:video", "total": 1, "ids": ["2603.14482v3"]}
+{"q": "abs:JEPA AND abs:identifiability", "total": 87, "ids": ["2410.19560v1", "2608.06799v1", "2611.30516v3", "2611.10806v1", "2609.31161v1", "2607.16274v3", "2610.34033v2", "2511.17354v4", "2609.40129v1", "2410.05016v3", "2610.14400v1", "2612.05238v1", "2610.22792v1", "2609.33110v1", "2606.07031v1", "2612.27869v2", "2511.08544v3", "2610.09457v1", "2607.09205v1", "2612.22331v1", "2612.35131v1", "2605.31580v1", "2611.28350v1", "2609.33487v1", "2609.20277v1", "2609.24749v1", "2611.05847v1", "2609.37250v2", "2610.29246v2", "2605.20107v2", "2610.02922v1", "2609.16551v1", "2611.30955v1", "2607.13612v1", "2602.09985v2", "2408.02514v1", "2609.09630v1", "2611.28978v1", "2607.07545v2", "2608.05720v2"]}
+{"q": "abs:\"self-distillation\" AND abs:noisy AND abs:features AND abs:linear", "total": 3, "ids": ["2512.11582v2", "2602.14029v1", "2610.22523v2"]}
+{"q": "abs:JEPA AND abs:\"slow features\"", "total": 3, "ids": ["2609.23881v1", "2602.18639v2", "2612.22322v1"]}
+{"q": "ti:\"Revisiting Feature Prediction for Learning Visual Representations from Video\"", "total": 1, "ids": ["2404.08471v1"]}
+{"q": "ti:\"Planning with latent dynamics models\"", "total": 1, "ids": ["2502.14819v4"]}
+{"q": "abs:JEPA AND abs:\"world model\" AND abs:planning", "total": 174, "ids": ["2606.27014v2", "2611.10806v1", "2611.25927v2", "2609.34085v1", "2606.09311v2", "2609.34375v1", "2608.06799v1", "2610.00722v2", "2612.29520v1", "2606.31232v1", "2610.06805v2", "2512.24497v4", "2602.12540v1", "2608.07409v1", "2610.28483v1", "2603.25981v1", "2607.25337v4", "2610.12818v1", "2612.29441v1", "2611.19771v1", "2607.29031v1", "2611.29609v1", "2601.00844v1", "2608.29029v3", "2612.30832v1", "2612.22331v1", "2612.11606v1", "2601.22032v2", "2506.09985v1", "2610.12407v2", "2610.10515v1", "2611.39342v1", "2608.29434v3", "2611.38780v1", "2609.36305v2", "2607.22000v1", "2612.28528v1", "2602.23058v2", "2611.39434v1", "2611.40543v1"]}
+{"q": "abs:\"latent world model\" AND abs:distractor*", "total": 6, "ids": ["2606.20104v2", "2610.00727v1", "2604.07426v1", "2609.23881v1", "2608.06706v1", "2610.09335v2"]}
+{"q": "ti:\"TD-MPC2\"", "total": 1, "ids": ["2310.16828v2"]}
+{"q": "ti:\"Temporal Difference Learning for Model Predictive Control\"", "total": 1, "ids": ["2203.04955v2"]}
+{"q": "ti:\"Mastering Diverse Domains through World Models\"", "total": 1, "ids": ["2301.04104v2"]}
+{"q": "abs:\"world model\" AND abs:reconstruction-free", "total": 79, "ids": ["2203.00494v1", "2603.01748v1", "2606.31232v1", "2609.30667v2", "2603.07083v2", "2601.00393v2", "2610.12407v2", "2405.15083v1", "2610.06100v1", "2608.29029v3", "2211.10831v1", "2606.21501v1", "2608.25017v1", "2609.33563v3", "2611.18807v1", "2611.13113v2", "2612.05187v2", "2603.07264v1", "2609.11553v1", "2506.21782v1", "2511.05540v3", "2609.34375v1", "2612.28582v1", "2507.00603v1", "2611.14420v1", "2608.24680v1", "2606.28757v2", "2402.15283v1", "2611.20090v2", "2611.01600v1", "2611.22077v1", "2501.16733v1", "2611.41056v1", "2605.07278v2", "2610.22450v1", "2610.12461v1", "2609.09418v3", "2304.07219v1", "2611.07245v1", "2511.05972v3"]}
+{"q": "abs:JEPA AND abs:\"world model\" AND abs:generalization AND abs:theory", "total": 4, "ids": ["2606.27014v2", "2407.10311v1", "2609.33347v2", "2608.04378v1"]}
+{"q": "abs:JEPA AND abs:planner AND abs:\"world model\"", "total": 53, "ids": ["2611.26825v1", "2611.39342v1", "2610.06805v2", "2612.28528v1", "2607.25337v4", "2611.22483v1", "2606.09311v2", "2612.11606v1", "2612.19224v1", "2612.29520v1", "2603.25981v1", "2601.22032v2", "2605.20811v1", "2612.21260v1", "2612.35332v1", "2612.22331v1", "2611.39434v1", "2612.04158v1", "2611.29453v1", "2611.41001v1", "2611.27124v1", "2609.30436v1", "2611.22470v2", "2612.06903v2", "2612.29746v1", "2605.15618v2", "2609.26299v2", "2611.17529v1", "2612.27272v1", "2608.19085v3", "2611.38023v1", "2611.25415v1", "2612.07779v1", "2610.35636v1", "2608.20065v2", "2612.32755v1", "2609.31868v3", "2609.05461v2", "2608.17496v1", "2612.22322v1"]}
+{"q": "ti:\"Do-JEPA\"", "total": 1, "ids": ["2609.37378v1"]}
+{"q": "abs:JEPA AND abs:intervention", "total": 30, "ids": ["2609.20800v1", "2610.05043v1", "2610.34033v2", "2610.17584v3", "2609.34375v1", "2610.25296v1", "2611.25671v1", "2612.32755v1", "2609.21906v1", "2611.22470v2", "2611.18668v1", "2608.01049v1", "2611.29856v1", "2612.06903v2", "2612.26681v1", "2601.22128v1", "2611.27638v1", "2609.33347v2", "2610.04778v1", "2610.12185v1", "2604.03266v1", "2603.29966v2", "2612.08881v3", "2610.24619v3", "2606.09936v1", "2511.16333v1", "2610.11704v1", "2607.12962v1", "2606.06631v1", "2609.19483v1"]}
+{"q": "abs:JEPA AND abs:graph", "total": 36, "ids": ["2608.00491v2", "2309.16014v3", "2607.18412v1", "2606.27014v2", "2608.04381v1", "2506.18194v1", "2612.05238v1", "2607.05238v3", "2608.05928v2", "2607.09798v1", "2612.35332v1", "2612.11606v1", "2403.06432v2", "2610.25163v1", "2609.24385v1", "2610.05409v1", "2609.38927v1", "2608.22583v2", "2612.07818v1", "2611.35067v1", "2607.00889v1", "2609.37378v1", "2604.23670v3", "2610.01373v2", "2611.04571v3", "2612.32411v1", "2606.12688v2", "2606.03787v3", "2602.22631v2", "2611.34509v2", "2609.32928v1", "2609.31868v3", "2608.20516v1", "2612.21260v1", "2607.04139v2", "2612.13120v2"]}
+{"q": "ti:JEPA AND ti:graph", "total": 5, "ids": ["2608.22583v2", "2609.32928v1", "2608.20516v1", "2608.00491v2", "2610.25163v1"]}
+{"q": "ti:NodeJEPA", "total": 1, "ids": ["2608.04381v1"]}
+{"q": "abs:JEPA AND abs:\"graph neural network\" AND abs:collapse", "total": 0, "ids": []}
+{"q": "abs:JEPA AND abs:hypergraph", "total": 0, "ids": []}
+{"q": "abs:JEPA AND abs:molecular AND abs:graph", "total": 3, "ids": ["2506.18194v1", "2608.05928v2", "2610.25163v1"]}
+{"q": "abs:JEPA AND abs:\"single-cell\"", "total": 5, "ids": ["2602.02093v1", "2605.15394v1", "2611.30955v1", "2608.05928v2", "2608.20065v2"]}
+{"q": "abs:JEPA AND abs:spiking AND abs:graph", "total": 1, "ids": ["2607.18412v1"]}
+{"q": "ti:\"Bootstrapped Representation Learning on Graphs\"", "total": 0, "ids": []}
+{"q": "ti:GraphMAE", "total": 3, "ids": ["2205.10803v3", "2609.39777v1", "2408.04294v1"]}
+{"q": "ti:\"Large-Scale Representation Learning on Graphs via Bootstrapping\"", "total": 1, "ids": ["2102.06514v3"]}
+{"q": "abs:\"graph world model\"", "total": 8, "ids": ["2609.34159v1", "2609.19315v1", "2610.19364v1", "2609.35545v2", "2507.10539v1", "2604.27895v1", "2608.08689v1", "2606.27780v3"]}
+{"q": "ti:\"graph world model\" OR ti:\"graph world models\"", "total": 12, "ids": ["2507.10539v1", "2606.27780v3", "2609.35545v2", "2604.27895v1", "2402.18174v1", "2407.04363v3", "2609.32837v1", "2608.08689v1", "2609.28670v1", "2609.19315v1", "2311.01180v1", "2610.19364v1"]}
+{"q": "abs:\"world model\" AND abs:\"graph neural network\" AND abs:action*", "total": 3, "ids": ["2402.03326v1", "2506.23126v4", "2202.05333v1"]}
+{"q": "ti:\"Graph Networks as Learnable Physics Engines for Inference and Control\"", "total": 1, "ids": ["1806.01242v1"]}
+{"q": "ti:\"Interaction Networks for Learning about Objects, Relations and Physics\"", "total": 1, "ids": ["1612.00222v1"]}
+{"q": "ti:\"Contrastive Learning of Structured World Models\"", "total": 1, "ids": ["1911.12247v2"]}
+{"q": "ti:\"Learning Mesh-Based Simulation with Graph Networks\"", "total": 1, "ids": ["2010.03409v4"]}
+{"q": "ti:\"Neural Dynamics on Complex Networks\"", "total": 1, "ids": ["1908.06491v2"]}
+{"q": "abs:\"network dynamics\" AND abs:\"graph neural\" AND abs:learn* AND abs:control", "total": 4, "ids": ["2604.02615v1", "1908.06491v2", "2611.27435v1", "2408.09845v1"]}
+{"q": "abs:\"control of network dynamics\" AND abs:neural", "total": 4, "ids": ["2205.06884v2", "2601.00178v3", "2604.02615v1", "2501.08567v2"]}
+{"q": "ti:\"Graph Neural Ordinary Differential Equations\"", "total": 6, "ids": ["1911.07532v4", "2311.12329v1", "2407.18108v1", "2604.24210v2", "2312.11198v1", "2607.18309v1"]}
+{"q": "abs:\"dynamics on networks\" AND abs:\"neural ODE\"", "total": 4, "ids": ["2108.02318v1", "2301.11683v1", "2307.06398v1", "2605.26167v1"]}
+{"q": "abs:\"graph\" AND abs:\"world model\" AND abs:JEPA AND abs:node*", "total": 3, "ids": ["2610.05409v1", "2607.00889v1", "2611.34509v2"]}
+{"q": "abs:\"gene regulatory network\" AND abs:\"world model\"", "total": 1, "ids": ["1706.04721v2"]}
+{"q": "abs:\"causal representation learning\" AND abs:interventions AND abs:identifiab*", "total": 0, "ids": []}
+{"q": "ti:\"Interventional Causal Representation Learning\"", "total": 1, "ids": ["2209.11924v4"]}
+{"q": "ti:\"Toward Causal Representation Learning\"", "total": 3, "ids": ["2102.11107v1", "2509.19058v1", "2305.02640v4"]}
+{"q": "abs:\"world model\" AND abs:\"interventions\" AND abs:graph AND abs:latent", "total": 9, "ids": ["2609.35545v2", "2506.23068v3", "2609.24352v2", "2610.07028v2", "2512.05933v2", "2611.33745v1", "2509.12387v1", "2611.04566v1", "2608.07809v2"]}
+{"q": "abs:\"action-conditioned\" AND abs:identifiab* AND abs:latent", "total": 0, "ids": []}
+{"q": "ti:\"Weakly supervised causal representation learning\"", "total": 1, "ids": ["2203.16437v3"]}
+{"q": "ti:\"Learning Latent Causal Graphs via Mixture Oracles\" OR ti:\"CITRIS\"", "total": 3, "ids": ["2106.15563v2", "2202.03169v3", "2310.12608v1"]}
+{"q": "abs:\"do-operator\" AND abs:\"world model\"", "total": 0, "ids": []}
+{"q": "ti:\"Predicting cellular responses to complex perturbations in high-throughput screens\"", "total": 0, "ids": []}
+{"q": "ti:scGPT", "total": 2, "ids": ["2603.10261v1", "2603.02952v1"]}
+{"q": "abs:perturbation AND abs:\"linear baseline\" AND abs:single-cell", "total": 0, "ids": []}
+{"q": "abs:\"perturbation prediction\" AND abs:benchmark AND abs:single-cell", "total": 14, "ids": ["2606.13713v1", "2609.01357v1", "2604.16776v1", "2606.27752v3", "2607.17227v2", "2602.19685v1", "2606.30695v2", "2609.35106v1", "2607.23447v1", "2602.23199v1", "2602.04901v2", "2602.07103v1", "2603.04736v2", "2610.25021v1"]}
+{"q": "abs:\"virtual cell\" AND abs:perturbation AND abs:\"world model\"", "total": 5, "ids": ["2512.00306v2", "2610.04475v1", "2603.25240v1", "2606.05925v2", "2605.28111v1"]}
+{"q": "abs:Perturb-seq AND abs:\"graph neural network\" AND abs:prediction", "total": 3, "ids": ["2503.14571v6", "2503.01682v1", "2606.14734v1"]}
+{"q": "abs:\"genetic perturbation\" AND abs:\"additive\" AND abs:baseline", "total": 3, "ids": ["2611.21959v1", "2610.05544v1", "2602.07408v2"]}
+{"q": "ti:\"compositional perturbation autoencoder\" OR ti:\"Learning interpretable cellular responses to complex perturbations\"", "total": 0, "ids": []}
+{"q": "abs:perturbation AND abs:\"simple baselines\" AND abs:\"foundation models\" AND abs:expression", "total": 0, "ids": []}
+{"q": "abs:\"perturbation\" AND abs:\"mean baseline\" AND abs:transcriptom*", "total": 2, "ids": ["2608.01734v1", "2606.12639v1"]}
+{"q": "abs:GEARS AND abs:perturbation AND abs:baseline", "total": 6, "ids": ["2611.10658v1", "2605.28111v1", "2604.19606v2", "2607.15275v1", "2610.05796v1", "2612.18043v1"]}
+{"q": "abs:\"Norman\" AND abs:perturbation AND abs:combinatorial", "total": 0, "ids": []}
+{"q": "ti:\"PertEval-scFM\" OR ti:\"Systema\"", "total": 0, "ids": []}
+{"q": "ti:\"Denoised MDPs\"", "total": 1, "ids": ["2206.15477v6"]}
+{"q": "abs:\"task-irrelevant\" AND abs:\"world model\" AND abs:reconstruction", "total": 9, "ids": ["2603.07083v2", "2608.06544v1", "2609.30667v2", "2405.15083v1", "2606.12217v1", "2110.14565v1", "2609.27753v1", "2605.25620v1", "2607.23969v2"]}
+{"q": "abs:distractors AND abs:\"model-based reinforcement learning\" AND abs:reconstruction", "total": 6, "ids": ["2412.05766v1", "2106.15612v2", "2611.34641v1", "2005.08114v1", "2405.06263v2", "2204.08585v1"]}
+{"q": "ti:\"Learning Invariant Representations for Reinforcement Learning without Reconstruction\"", "total": 1, "ids": ["2006.10742v2"]}
+{"q": "ti:\"Learning Task Informed Abstractions\"", "total": 1, "ids": ["2106.15612v2"]}
+{"q": "ti:\"Iso-Dream\"", "total": 1, "ids": ["2205.13817v3"]}
+{"q": "ti:\"Dreaming: Model-based Reinforcement Learning by Latent Imagination without Reconstruction\"", "total": 1, "ids": ["2007.14535v2"]}
+{"q": "abs:\"Noisy TV\" OR abs:\"noisy-TV\"", "total": 10, "ids": ["2412.04775v1", "2509.25438v2", "2308.04836v2", "2407.12437v1", "2506.09270v1", "2203.02481v1", "2211.10515v2", "2309.00082v2", "2409.05358v2", "2606.11417v1"]}
+{"q": "ti:\"Learning by Reconstruction Produces Uninformative Features For Perception\"", "total": 1, "ids": ["2402.11337v1"]}
+{"q": "abs:reconstruction AND abs:\"uninformative features\"", "total": 1, "ids": ["2402.11337v1"]}
+{"q": "ti:\"Understanding self-predictive learning for reinforcement learning\"", "total": 1, "ids": ["2212.03319v1"]}
+{"q": "ti:\"Bridging State and History Representations: Understanding Self-Predictive RL\"", "total": 1, "ids": ["2401.08898v3"]}
+{"q": "ti:\"Learning and Leveraging World Models in Visual Representation Learning\"", "total": 1, "ids": ["2403.00504v1"]}
+{"q": "abs:\"joint embedding\" AND abs:reconstruction AND abs:\"noise\" AND abs:theory AND abs:linear", "total": 0, "ids": []}
+{"q": "abs:\"self-predictive\" AND abs:\"distractors\"", "total": 2, "ids": ["2401.08898v3", "2612.29323v1"]}
+{"q": "abs:JEPA AND abs:MAE AND abs:\"noisy\"", "total": 0, "ids": []}
+{"q": "ti:\"Data-Efficient Reinforcement Learning with Self-Predictive Representations\"", "total": 1, "ids": ["2007.05929v4"]}
+{"q": "ti:\"Dream to Control\"", "total": 2, "ids": ["1912.01603v3", "2604.22847v1"]}
+{"q": "ti:\"Learning Latent Dynamics for Planning from Pixels\"", "total": 1, "ids": ["1811.04551v5"]}
+{"q": "abs:JEPA AND abs:distractor*", "total": 12, "ids": ["2610.00727v1", "2211.10831v1", "2611.25671v1", "2609.23881v1", "2601.14354v1", "2610.12407v2", "2612.07779v1", "2602.14771v6", "2602.18639v2", "2606.20104v2", "2606.22089v1", "2607.23969v2"]}
+{"q": "abs:\"latent world model\" AND abs:\"nuisance\"", "total": 3, "ids": ["2609.37378v1", "2610.15429v2", "2608.06706v1"]}
+{"q": "abs:\"world model\" AND abs:graph AND abs:intervention* AND abs:node*", "total": 0, "ids": []}
+{"q": "abs:JEPA AND abs:perturbation AND abs:gene", "total": 4, "ids": ["2602.02093v1", "2611.30955v1", "2608.05928v2", "2612.07818v1"]}
+{"q": "abs:JEPA AND abs:\"temporally correlated\"", "total": 3, "ids": ["2606.16076v1", "2610.13315v1", "2607.11998v1"]}
+{"q": "abs:JEPA AND abs:noise AND abs:predictable", "total": 50, "ids": ["2603.14131v1", "2211.10831v1", "2608.29029v3", "2602.02093v1", "2611.13572v1", "2602.19322v2", "2609.16778v2", "2609.31161v1", "2607.04978v2", "2609.15770v1", "2606.07770v2", "2509.25449v1", "2610.13315v1", "2605.31580v1", "2507.18424v1", "2610.39302v1", "2602.22617v1", "2611.17905v1", "2610.27921v1", "2601.01577v1", "2603.22649v1", "2611.41220v2", "2610.12407v2", "2607.13612v1", "2605.15394v1"]}
+{"q": "abs:\"latent\" AND abs:planning AND abs:\"graph neural network\" AND abs:\"model predictive control\"", "total": 1, "ids": ["2104.12149v2"]}
+{"q": "abs:\"cross-entropy method\" AND abs:\"latent\" AND abs:graph AND abs:dynamics", "total": 0, "ids": []}
+{"q": "abs:\"epidemic\" AND abs:\"graph\" AND abs:\"world model\"", "total": 2, "ids": ["2609.35545v2", "2602.12373v2"]}
+{"q": "abs:\"network\" AND abs:\"node intervention*\" AND abs:\"learned dynamics\"", "total": 0, "ids": []}
+{"q": "abs:\"causal\" AND abs:\"graph neural network\" AND abs:interventions AND abs:dynamics AND abs:simulat*", "total": 0, "ids": []}
+{"q": "abs:\"self-supervised\" AND abs:\"graph\" AND abs:dynamics AND abs:\"joint embedding\"", "total": 1, "ids": ["2403.06432v2"]}
+{"q": "abs:JEPA AND abs:\"time series\" AND abs:\"world model\" AND abs:action*", "total": 3, "ids": ["2610.37963v1", "2610.05409v1", "2612.26681v1"]}
+{"q": "abs:\"world model\" AND abs:\"gene\" AND abs:perturbation AND abs:latent AND abs:action*", "total": 2, "ids": ["2610.04475v1", "2605.28111v1"]}
+{"q": "abs:JEPA AND abs:\"Gaussian\" AND abs:\"world model\" AND abs:\"collapse\"", "total": 10, "ids": ["2605.09241v1", "2608.07409v1", "2608.29029v3", "2603.19312v3", "2607.13612v1", "2608.17542v1", "2608.27367v4", "2609.32921v2", "2612.14476v1", "2611.00427v1"]}
+{"q": "abs:JEPA AND abs:graph AND abs:dynamics", "total": 8, "ids": ["2607.18412v1", "2403.06432v2", "2607.05238v3", "2609.38927v1", "2610.05409v1", "2609.37378v1", "2610.01373v2", "2612.21260v1"]}
+{"q": "au:Balestriero AND abs:\"world model\"", "total": 24, "ids": ["2611.24778v1", "2610.26844v2", "2606.20104v2", "2609.33940v1", "2610.15267v2", "2610.06805v2", "2608.11174v2", "2605.26379v2", "2610.15429v2", "2602.08968v2", "2602.11389v2", "2610.09048v2", "2610.09457v1", "2603.19312v3", "2604.03208v3", "2610.12818v1", "2608.22642v4", "2603.12231v3", "2611.23151v1", "2602.03604v3", "2605.21800v1", "2609.10464v1", "2602.07050v1", "2609.23881v1"]}
+{"q": "au:Klindt AND abs:JEPA", "total": 3, "ids": ["2610.09457v1", "2609.23881v1", "2606.20707v2"]}
+{"q": "abs:\"latent planning\" AND abs:graph AND abs:\"world model\" AND abs:node", "total": 0, "ids": []}
+{"q": "abs:\"perturbation\" AND abs:\"world model\" AND abs:\"gene regulatory\"", "total": 0, "ids": []}
+{"q": "abs:\"intervention\" AND abs:\"latent world model\" AND abs:effect", "total": 2, "ids": ["2612.26681v1", "2611.40265v1"]}
+{"q": "abs:\"JEPA\" AND abs:\"reconstruction\" AND abs:\"controlled\" AND abs:\"world model\"", "total": 33, "ids": ["2606.31232v1", "2610.00727v1", "2606.27014v2", "2609.34375v1", "2610.12818v1", "2603.07083v2", "2609.33563v3", "2611.25671v1", "2611.34830v1", "2609.30214v1", "2601.01577v1", "2607.25337v4", "2611.41536v2", "2605.06388v1", "2610.13956v1", "2611.22077v1", "2610.23982v1", "2610.07540v1", "2609.03565v2", "2604.09877v2", "2508.10489v1", "2608.20065v2", "2605.00412v3", "2604.16585v1", "2609.14561v1", "2610.03587v2", "2612.28582v1", "2602.18639v2", "2612.16079v1", "2611.06901v1"]}
+{"q": "abs:\"reconstruction\" AND abs:\"latent prediction\" AND abs:\"world model\" AND abs:comparison", "total": 0, "ids": []}
+{"q": "abs:\"world model\" AND abs:\"linear identifiability\"", "total": 3, "ids": ["2606.12471v2", "2605.26379v2", "2610.09457v1"]}
+{"q": "abs:\"action-conditioned\" AND abs:graph AND abs:JEPA", "total": 4, "ids": ["2606.27014v2", "2607.09798v1", "2612.35332v1", "2610.05409v1"]}
+{"q": "abs:\"action-conditioned\" AND abs:\"graph neural network\" AND abs:\"world model\"", "total": 1, "ids": ["2402.03326v1"]}
+{"q": "abs:\"clamp*\" AND abs:\"graph neural network\" AND abs:dynamics AND abs:intervention*", "total": 0, "ids": []}
+{"q": "abs:\"interventions\" AND abs:\"graph neural network\" AND abs:\"gene regulatory\" AND abs:dynamics AND abs:predict*", "total": 0, "ids": []}
+{"q": "abs:\"Kuramoto\" AND abs:\"neural\" AND abs:control AND abs:learned", "total": 13, "ids": ["2501.07948v1", "2508.05778v2", "2403.15267v2", "2310.12178v2", "1906.07672v1", "2501.04538v2", "2207.02530v1", "2510.16016v1", "2503.01775v4", "2509.12953v1", "2205.00579v1", "2410.00976v4", "2611.07646v1"]}
+{"q": "abs:\"world model\" AND abs:\"power grid\" AND abs:graph", "total": 0, "ids": []}
+{"q": "abs:\"latent dynamics\" AND abs:\"graph\" AND abs:\"self-supervised\" AND abs:\"without reconstruction\"", "total": 0, "ids": []}
+{"q": "abs:SIGReg AND abs:\"world model\" AND abs:hyperparameter", "total": 0, "ids": []}
+{"q": "abs:\"intervention fidelity\" OR abs:\"effect error\" AND abs:\"world model\"", "total": 11, "ids": ["2610.25764v1", "2609.37378v1", "2608.29998v1", "2611.05832v1", "2602.13977v3", "2405.16219v2", "2602.06964v1", "2607.03942v1", "2608.11154v2", "2612.11367v1", "2607.08349v1"]}
+{"q": "abs:\"perturbation\" AND abs:\"latent space\" AND abs:\"Perturb-seq\" AND abs:additive", "total": 0, "ids": []}
+{"q": "abs:\"world model\" AND abs:\"Perturb-seq\"", "total": 1, "ids": ["2605.28111v1"]}
+{"q": "abs:JEPA AND abs:CRISPR", "total": 0, "ids": []}
+{"q": "abs:JEPA AND abs:\"gene regulatory\"", "total": 0, "ids": []}
+{"q": "abs:JEPA AND abs:\"network control\"", "total": 1, "ids": ["2602.07000v1"]}
+{"q": "abs:\"world model\" AND abs:\"genetic perturbation*\" AND abs:graph", "total": 1, "ids": ["2611.10658v1"]}
+{"q": "abs:\"latent world model\" AND abs:\"graph-structured\" AND abs:action*", "total": 0, "ids": []}
+{"q": "abs:JEPA AND abs:\"node-level\" AND abs:dynamics", "total": 0, "ids": []}

@@ -1,0 +1,15 @@
+ti:"compositional perturbation autoencoder" OR ti:"Learning interpretable cellular responses to complex perturbations"
+abs:perturbation AND abs:"simple baselines" AND abs:"foundation models" AND abs:expression
+abs:"perturbation" AND abs:"mean baseline" AND abs:transcriptom*
+abs:GEARS AND abs:perturbation AND abs:baseline
+abs:"Norman" AND abs:perturbation AND abs:combinatorial
+ti:"PertEval-scFM" OR ti:"Systema"
+# (g) distractors / nuisance
+ti:"Denoised MDPs"
+abs:"task-irrelevant" AND abs:"world model" AND abs:reconstruction
+abs:distractors AND abs:"model-based reinforcement learning" AND abs:reconstruction
+ti:"Learning Invariant Representations for Reinforcement Learning without Reconstruction"
+ti:"Learning Task Informed Abstractions"
+ti:"Iso-Dream"
+ti:"Dreaming: Model-based Reinforcement Learning by Latent Imagination without Reconstruction"
+abs:"Noisy TV" OR abs:"noisy-TV"

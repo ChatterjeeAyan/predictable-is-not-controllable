@@ -1,0 +1,13 @@
+abs:"world model" AND abs:graph AND abs:intervention* AND abs:node*
+abs:JEPA AND abs:perturbation AND abs:gene
+abs:JEPA AND abs:"temporally correlated"
+abs:JEPA AND abs:noise AND abs:predictable
+abs:"latent" AND abs:planning AND abs:"graph neural network" AND abs:"model predictive control"
+abs:"cross-entropy method" AND abs:"latent" AND abs:graph AND abs:dynamics
+abs:"epidemic" AND abs:"graph" AND abs:"world model"
+abs:"network" AND abs:"node intervention*" AND abs:"learned dynamics"
+abs:"causal" AND abs:"graph neural network" AND abs:interventions AND abs:dynamics AND abs:simulat*
+abs:"self-supervised" AND abs:"graph" AND abs:dynamics AND abs:"joint embedding"
+abs:JEPA AND abs:"time series" AND abs:"world model" AND abs:action*
+abs:"world model" AND abs:"gene" AND abs:perturbation AND abs:latent AND abs:action*
+abs:JEPA AND abs:"Gaussian" AND abs:"world model" AND abs:"collapse"

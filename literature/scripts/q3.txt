@@ -1,0 +1,12 @@
+# (c) graph JEPA / graph SSL
+abs:JEPA AND abs:graph
+ti:JEPA AND ti:graph
+ti:NodeJEPA
+abs:JEPA AND abs:"graph neural network" AND abs:collapse
+abs:JEPA AND abs:hypergraph
+abs:JEPA AND abs:molecular AND abs:graph
+abs:JEPA AND abs:"single-cell"
+abs:JEPA AND abs:spiking AND abs:graph
+ti:"Bootstrapped Representation Learning on Graphs"
+ti:GraphMAE
+ti:"Large-Scale Representation Learning on Graphs via Bootstrapping"

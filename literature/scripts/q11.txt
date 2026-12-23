@@ -1,0 +1,6 @@
+abs:JEPA AND abs:CRISPR
+abs:JEPA AND abs:"gene regulatory"
+abs:JEPA AND abs:"network control"
+abs:"world model" AND abs:"genetic perturbation*" AND abs:graph
+abs:"latent world model" AND abs:"graph-structured" AND abs:action*
+abs:JEPA AND abs:"node-level" AND abs:dynamics

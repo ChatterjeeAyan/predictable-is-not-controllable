@@ -1,0 +1,11 @@
+abs:"action-conditioned" AND abs:graph AND abs:JEPA
+abs:"action-conditioned" AND abs:"graph neural network" AND abs:"world model"
+abs:"clamp*" AND abs:"graph neural network" AND abs:dynamics AND abs:intervention*
+abs:"interventions" AND abs:"graph neural network" AND abs:"gene regulatory" AND abs:dynamics AND abs:predict*
+abs:"Kuramoto" AND abs:"neural" AND abs:control AND abs:learned
+abs:"world model" AND abs:"power grid" AND abs:graph
+abs:"latent dynamics" AND abs:"graph" AND abs:"self-supervised" AND abs:"without reconstruction"
+abs:SIGReg AND abs:"world model" AND abs:hyperparameter
+abs:"intervention fidelity" OR abs:"effect error" AND abs:"world model"
+abs:"perturbation" AND abs:"latent space" AND abs:"Perturb-seq" AND abs:additive
+abs:"world model" AND abs:"Perturb-seq"

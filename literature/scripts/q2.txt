@@ -1,0 +1,18 @@
+# (a) more
+ti:"V-JEPA" AND ti:features AND ti:video
+abs:JEPA AND abs:identifiability
+abs:"self-distillation" AND abs:noisy AND abs:features AND abs:linear
+abs:JEPA AND abs:"slow features"
+ti:"Revisiting Feature Prediction for Learning Visual Representations from Video"
+# (b) world models / planning
+ti:"Planning with latent dynamics models"
+abs:JEPA AND abs:"world model" AND abs:planning
+abs:"latent world model" AND abs:distractor*
+ti:"TD-MPC2"
+ti:"Temporal Difference Learning for Model Predictive Control"
+ti:"Mastering Diverse Domains through World Models"
+abs:"world model" AND abs:reconstruction-free
+abs:JEPA AND abs:"world model" AND abs:generalization AND abs:theory
+abs:JEPA AND abs:planner AND abs:"world model"
+ti:"Do-JEPA"
+abs:JEPA AND abs:intervention

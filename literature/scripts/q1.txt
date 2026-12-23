@@ -1,0 +1,12 @@
+# (a) JEPA foundations
+all:"joint-embedding predictive architecture"
+abs:JEPA AND abs:collapse
+abs:JEPA AND abs:reconstruction AND abs:noisy
+ti:"How JEPA Avoids Noisy Features"
+abs:JEPA AND abs:"implicit bias"
+ti:LeJEPA
+abs:SIGReg
+ti:VICReg
+ti:"Bootstrap your own latent"
+ti:V-JEPA
+abs:JEPA AND abs:theory AND abs:identifiab*

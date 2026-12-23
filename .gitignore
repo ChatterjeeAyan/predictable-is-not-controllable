@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+logs/
+data/
+out/
+.venv/
+literature/raw/
+literature/raw_crossref/

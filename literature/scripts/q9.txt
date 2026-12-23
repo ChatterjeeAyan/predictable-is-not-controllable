@@ -1,0 +1,9 @@
+abs:JEPA AND abs:graph AND abs:dynamics
+au:Balestriero AND abs:"world model"
+au:Klindt AND abs:JEPA
+abs:"latent planning" AND abs:graph AND abs:"world model" AND abs:node
+abs:"perturbation" AND abs:"world model" AND abs:"gene regulatory"
+abs:"intervention" AND abs:"latent world model" AND abs:effect
+abs:"JEPA" AND abs:"reconstruction" AND abs:"controlled" AND abs:"world model"
+abs:"reconstruction" AND abs:"latent prediction" AND abs:"world model" AND abs:comparison
+abs:"world model" AND abs:"linear identifiability"

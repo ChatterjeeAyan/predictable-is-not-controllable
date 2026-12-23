@@ -1,0 +1,17 @@
+# (e) intervention / causal
+abs:"causal representation learning" AND abs:interventions AND abs:identifiab*
+ti:"Interventional Causal Representation Learning"
+ti:"Toward Causal Representation Learning"
+abs:"world model" AND abs:"interventions" AND abs:graph AND abs:latent
+abs:"action-conditioned" AND abs:identifiab* AND abs:latent
+ti:"Weakly supervised causal representation learning"
+ti:"Learning Latent Causal Graphs via Mixture Oracles" OR ti:"CITRIS"
+abs:"do-operator" AND abs:"world model"
+# (f) perturbation prediction
+ti:"Predicting cellular responses to complex perturbations in high-throughput screens"
+ti:scGPT
+abs:perturbation AND abs:"linear baseline" AND abs:single-cell
+abs:"perturbation prediction" AND abs:benchmark AND abs:single-cell
+abs:"virtual cell" AND abs:perturbation AND abs:"world model"
+abs:Perturb-seq AND abs:"graph neural network" AND abs:prediction
+abs:"genetic perturbation" AND abs:"additive" AND abs:baseline

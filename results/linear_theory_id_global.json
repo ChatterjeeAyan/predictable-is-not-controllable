@@ -1,0 +1,162 @@
+[
+ {
+  "case": "nuisance",
+  "rho_nu": 0.9,
+  "mu": 0.1,
+  "global_state_share": 0.06411028102546698,
+  "pair_w": 0.0641,
+  "loss": 0.5787201027552479
+ },
+ {
+  "case": "nuisance",
+  "rho_nu": 0.9,
+  "mu": 0.25,
+  "global_state_share": 0.9999999999087286,
+  "pair_w": 1.0,
+  "loss": 0.7749019607889258
+ },
+ {
+  "case": "nuisance",
+  "rho_nu": 0.9,
+  "mu": 0.5,
+  "global_state_share": 0.9999999999961368,
+  "pair_w": 1.0,
+  "loss": 1.0298039215692494
+ },
+ {
+  "case": "nuisance",
+  "rho_nu": 0.9,
+  "mu": 1.0,
+  "global_state_share": 0.9999999999985143,
+  "pair_w": 1.0,
+  "loss": 1.539607843137822
+ },
+ {
+  "case": "nuisance",
+  "rho_nu": 0.9,
+  "mu": 2.0,
+  "global_state_share": 0.9999999999995437,
+  "pair_w": 1.0,
+  "loss": 2.559215686274886
+ },
+ {
+  "case": "nuisance",
+  "rho_nu": 0.95,
+  "mu": 0.1,
+  "global_state_share": 0.014809651795401812,
+  "pair_w": 0.0148,
+  "loss": 0.39455238512714136
+ },
+ {
+  "case": "nuisance",
+  "rho_nu": 0.95,
+  "mu": 0.25,
+  "global_state_share": 0.1650035356182708,
+  "pair_w": 0.165,
+  "loss": 0.6474304258670381
+ },
+ {
+  "case": "nuisance",
+  "rho_nu": 0.95,
+  "mu": 0.5,
+  "global_state_share": 0.3984816892129041,
+  "pair_w": 0.3985,
+  "loss": 0.994638877375966
+ },
+ {
+  "case": "nuisance",
+  "rho_nu": 0.95,
+  "mu": 1.0,
+  "global_state_share": 0.9999999999942908,
+  "pair_w": 1.0,
+  "loss": 1.5396078431378668
+ },
+ {
+  "case": "nuisance",
+  "rho_nu": 0.95,
+  "mu": 2.0,
+  "global_state_share": 0.9999999999995612,
+  "pair_w": 1.0,
+  "loss": 2.5592156862746918
+ },
+ {
+  "case": "nuisance",
+  "rho_nu": 0.99,
+  "mu": 0.1,
+  "global_state_share": 0.03453302140884146,
+  "pair_w": 0.034550000000000004,
+  "loss": 0.2184197617608116
+ },
+ {
+  "case": "nuisance",
+  "rho_nu": 0.99,
+  "mu": 0.25,
+  "global_state_share": 0.07773797869274558,
+  "pair_w": 0.07775,
+  "loss": 0.43742541641319455
+ },
+ {
+  "case": "nuisance",
+  "rho_nu": 0.99,
+  "mu": 0.5,
+  "global_state_share": 0.131601873060554,
+  "pair_w": 0.1316,
+  "loss": 0.7722470957968893
+ },
+ {
+  "case": "nuisance",
+  "rho_nu": 0.99,
+  "mu": 1.0,
+  "global_state_share": 0.22602371235741933,
+  "pair_w": 0.226,
+  "loss": 1.4004404239266857
+ },
+ {
+  "case": "nuisance",
+  "rho_nu": 0.99,
+  "mu": 2.0,
+  "global_state_share": 0.9999999999572227,
+  "pair_w": 1.0,
+  "loss": 2.559215686278265
+ },
+ {
+  "case": "controllable",
+  "rho_nu": 0.95,
+  "mu": 0.1,
+  "global_state_share": 2.9442229673813057e-13,
+  "pair_w": 0.0,
+  "loss": 0.23038461538496877
+ },
+ {
+  "case": "controllable",
+  "rho_nu": 0.95,
+  "mu": 0.25,
+  "global_state_share": 8.67653189721927e-14,
+  "pair_w": 0.0,
+  "loss": 0.5534615384617154
+ },
+ {
+  "case": "controllable",
+  "rho_nu": 0.95,
+  "mu": 0.5,
+  "global_state_share": 1.203360491909549e-13,
+  "pair_w": 0.0,
+  "loss": 1.0919230769234982
+ },
+ {
+  "case": "controllable",
+  "rho_nu": 0.95,
+  "mu": 1.0,
+  "global_state_share": 2.125218765604177e-13,
+  "pair_w": 0.0,
+  "loss": 2.1688461538474915
+ },
+ {
+  "case": "controllable",
+  "rho_nu": 0.95,
+  "mu": 2.0,
+  "global_state_share": 5.671914173571682e-14,
+  "pair_w": 0.0,
+  "loss": 4.322692307692976
+ }
+]
